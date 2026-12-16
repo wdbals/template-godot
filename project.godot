@@ -24,6 +24,10 @@ window/size/window_height_override=720
 window/stretch/mode="canvas_items"
 window/vsync/vsync_mode=1
 
+[gui]
+
+theme/custom="res://game_content/assets/themes/default_ui.tres"
+
 [input]
 
 move_left={

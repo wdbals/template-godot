@@ -68,6 +68,7 @@ godot --editor --path .
 │   │   ├── audio/
 │   │   ├── music/
 │   │   ├── fonts/
+│   │   ├── themes/
 │   │   └── materials/
 │   └── icon.png
 ├── tests/                         # Pruebas locales; ignorado por Git
@@ -82,6 +83,19 @@ añadir el primer archivo real.
 Como recomendación, guarda los recursos exclusivos de una escena junto a ella, en
 subcarpetas locales como `assets/`. Reserva `game_content/assets/` para recursos
 compartidos entre varias escenas o sistemas.
+
+## Tipografía de la interfaz
+
+El tema global `game_content/assets/themes/default_ui.tres` usa
+**Atkinson Hyperlegible Next** en peso Regular. Para usar **Inter** en todo el
+juego, abre el tema en el Inspector y asigna
+`game_content/assets/fonts/inter/Inter.ttf` a **Default Font**. Ambas fuentes
+son variables. Para usar Semibold en un control, crea un recurso
+`FontVariation` con la fuente como base y ajusta el eje **Weight** a 600.
+
+Cada fuente incluye su propio `OFL.txt` con el aviso de copyright. Si
+distribuyes los archivos de fuente con el juego, incluye las licencias
+correspondientes junto a la compilación.
 
 ## Puppy Core
 
