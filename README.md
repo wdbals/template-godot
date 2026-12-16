@@ -90,7 +90,7 @@ No hay autoloads de Puppy Core activados por defecto. Añade a `[autoload]` en
 
 El layout de audio apunta directamente a
 `res://puppy_core/audio/default_bus_layout.tres` y aporta los buses `Master`,
-`SFX`, `UI`, `Music` y `Voice`.
+`SFX`, `UI`, `Music`, `Voice` y `Ambience`.
 
 ## Capas de colisión
 
