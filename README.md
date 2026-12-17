@@ -60,7 +60,8 @@ godot --editor --path .
 │   │   │   ├── hud/
 │   │   │   ├── menus/
 │   │   │   └── common/
-│   │   └── main.tscn
+│   │   ├── main.tscn
+│   │   └── world_screen.tscn
 │   ├── autoloads/                 # Coordinadores específicos del juego
 │   ├── modules/                   # Módulos específicos del juego
 │   ├── assets/
@@ -83,6 +84,20 @@ añadir el primer archivo real.
 Como recomendación, guarda los recursos exclusivos de una escena junto a ella, en
 subcarpetas locales como `assets/`. Reserva `game_content/assets/` para recursos
 compartidos entre varias escenas o sistemas.
+
+## Resolución del mundo y del HUD
+
+`main.tscn` hereda de `world_screen.tscn`. Instancia el nivel 2D o 3D bajo
+`WorldDisplay/WorldViewport` y coloca los controles del HUD bajo el `CanvasLayer`
+`HUD`. Si cada nivel tiene su propia escena de entrada, haz que herede de
+`world_screen.tscn` y añade el nivel bajo el mismo `WorldViewport`.
+
+La ventana usa una resolución base de 1280 × 720 para la interfaz, con el modo
+`canvas_items`. `WorldDisplay` renderiza el mundo a 640 × 360 con
+`stretch_shrink = 2` y lo amplía con filtrado por vecino más cercano. Ajusta
+`stretch_shrink` en `WorldDisplay` para cambiar la resolución del mundo sin
+alterar la del HUD. Con `stretch` activado, el contenedor calcula el tamaño de
+`WorldViewport` a partir de sus propias dimensiones.
 
 ## Tipografía de la interfaz
 

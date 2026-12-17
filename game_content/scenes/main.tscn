@@ -1,3 +1,5 @@
 [gd_scene format=3]
 
-[node name="PuppiesGame" type="Node"]
+[ext_resource type="PackedScene" path="res://game_content/scenes/world_screen.tscn" id="1_screen"]
+
+[node name="PuppiesGame" instance=ExtResource("1_screen")]
